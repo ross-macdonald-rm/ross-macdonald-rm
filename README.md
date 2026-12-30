@@ -1,21 +1,22 @@
-# Hi, I'm Ross 👋
+# Ross MacDonald
 
-I build tools that check whether systems are secure, fair and working as they should. I use AI to build them, and I test what it gives me.
+I design and build tools that check whether systems are secure, fair and working as they should. My main interests are access control, code risk and AI governance.
 
-## ✅ Finished
+For each project I choose the problem, set the direction, and test the result until it holds up. I work with AI coding tools, and the decisions are mine.
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**Home security summary**](https://github.com/ross-macdonald-rm/home-security-summary-app) | Shows what my Ring cameras recorded last night, and whether it was a normal night | TypeScript, Node.js, SQLite |
-| **AWS Privileged Access Dashboard** (private for now) | Finds AWS accounts with more access than they need, and shows the evidence | Python, FastAPI, PostgreSQL |
-| **PR Risk Reviewer** (private for now) | Flags risky code changes for a person to review, and measures how often it's right | Python |
-| **ActLens** (private for now) | Checks documents for gaps against the EU AI Act, and links each one to the official article | TypeScript, Next.js, Supabase |
-| [**Clear & Obvious**](https://github.com/ross-macdonald-rm/clear-and-obvious) | Puts you in the VAR room: watch the replays and make the call ([play it](https://clearandobvious.pages.dev)) | JavaScript, Three.js, Python |
+## Security and AI governance
 
-## 🚧 In progress
+| Project | What it does | Built with | Status |
+|---|---|---|---|
+| **AWS Privileged Access Dashboard** | Finds AWS accounts with more access than they need, and shows the evidence | Python, FastAPI, PostgreSQL | Finished, private |
+| **PR Risk Reviewer** | Flags risky code changes for a person to review, and measures how often it is right | Python | Finished, private |
+| **ActLens** | Checks documents for gaps against the EU AI Act, and links each gap to the official article | TypeScript, Next.js, Supabase | Finished, private |
+| **AgentForge** | Runs teams of AI agents through business workflows, with evidence and human approval built in | | In progress, private |
 
-- **AgentForge**: runs teams of AI agents through business workflows, with evidence and human approval built in. I've just started it, and it's private while I work on it.
+## Apps and data
 
-## 📦 Earlier work
-
-- [**Salary prediction**](https://github.com/ross-macdonald-rm/salarypredictionportfolio): predicts pay from job postings. I started it in 2019 and finished it in 2026.
+| Project | What it does | Built with | Status |
+|---|---|---|---|
+| [**Home security summary**](https://github.com/ross-macdonald-rm/home-security-summary-app) | Reports what my Ring cameras recorded overnight, and whether anything was out of the ordinary | TypeScript, Node.js, SQLite | Finished, public |
+| [**Clear & Obvious**](https://github.com/ross-macdonald-rm/clear-and-obvious) | A browser game that puts you in the VAR room: watch the replays and make the call ([play it](https://clearandobvious.pages.dev)) | JavaScript, Three.js, Python | Finished, public |
+| [**Salary prediction**](https://github.com/ross-macdonald-rm/salarypredictionportfolio) | Predicts pay from job postings, comparing four approaches. Started in 2019, finished in 2026 | Python | Finished, public |

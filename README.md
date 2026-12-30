@@ -10,6 +10,7 @@ I build tools that check whether systems are secure, fair and working as they sh
 | **AWS Privileged Access Dashboard** (private for now) | Finds AWS accounts with more access than they need, and shows the evidence | Python, FastAPI, PostgreSQL |
 | **PR Risk Reviewer** (private for now) | Flags risky code changes for a person to review, and measures how often it's right | Python |
 | **ActLens** (private for now) | Checks documents for gaps against the EU AI Act, and links each one to the official article | TypeScript, Next.js, Supabase |
+| [**Clear & Obvious**](https://github.com/ross-macdonald-rm/clear-and-obvious) | Puts you in the VAR room: watch the replays and make the call ([play it](https://clearandobvious.pages.dev)) | JavaScript, Three.js, Python |
 
 ## 🚧 In progress
 

@@ -8,7 +8,7 @@ For each project I choose the problem, set the direction, and test the result un
 
 | Project | What it does | Built with | Status |
 |---|---|---|---|
-| **AWS Privileged Access Dashboard** | Finds AWS accounts with more access than they need, and shows the evidence | Python, FastAPI, PostgreSQL | Finished, private |
+| **AWS Privileged Access Dashboard** | Finds AWS accounts with more access than they need, and shows the evidence | Python, FastAPI, PostgreSQL | Prototype, private |
 | **PR Risk Reviewer** | Flags risky code changes for a person to review, and measures how often it is right on made-up examples | Python | Finished, private |
 | **ActLens** | Checks documents for gaps against the EU AI Act, and links each gap to the official article | TypeScript, Next.js, Supabase | Finished, private |
 | **AgentForge** | Checks a made-up bank's access records against its rules. Code decides who passes, AI agents explain why, and a person approves the report | Python | In progress, private |
